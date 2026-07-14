@@ -1,0 +1,12 @@
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksAdminModule~\Project\bin\Release\net6.0\linux-x64\BlocksAdminModule.deps.json
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksAdminModule~\Project\bin\Release\net6.0\linux-x64\BlocksAdminModule.dll
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksAdminModule~\Project\bin\Release\net6.0\linux-x64\BlocksAdminModule.pdb
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksAdminModule~\Project\obj\Release\net6.0\linux-x64\BlocksAdminModule.csproj.AssemblyReference.cache
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksAdminModule~\Project\obj\Release\net6.0\linux-x64\BlocksAdminModule.GeneratedMSBuildEditorConfig.editorconfig
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksAdminModule~\Project\obj\Release\net6.0\linux-x64\BlocksAdminModule.AssemblyInfoInputs.cache
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksAdminModule~\Project\obj\Release\net6.0\linux-x64\BlocksAdminModule.AssemblyInfo.cs
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksAdminModule~\Project\obj\Release\net6.0\linux-x64\BlocksAdminModule.csproj.CoreCompileInputs.cache
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksAdminModule~\Project\obj\Release\net6.0\linux-x64\BlocksAdminModule.dll
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksAdminModule~\Project\obj\Release\net6.0\linux-x64\refint\BlocksAdminModule.dll
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksAdminModule~\Project\obj\Release\net6.0\linux-x64\BlocksAdminModule.pdb
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksAdminModule~\Project\obj\Release\net6.0\linux-x64\ref\BlocksAdminModule.dll

@@ -1,0 +1,12 @@
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksGameModule~\Project\bin\Release\net6.0\linux-x64\BlocksGameModule.deps.json
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksGameModule~\Project\bin\Release\net6.0\linux-x64\BlocksGameModule.dll
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksGameModule~\Project\bin\Release\net6.0\linux-x64\BlocksGameModule.pdb
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksGameModule~\Project\obj\Release\net6.0\linux-x64\BlocksGameModule.csproj.AssemblyReference.cache
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksGameModule~\Project\obj\Release\net6.0\linux-x64\BlocksGameModule.GeneratedMSBuildEditorConfig.editorconfig
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksGameModule~\Project\obj\Release\net6.0\linux-x64\BlocksGameModule.AssemblyInfoInputs.cache
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksGameModule~\Project\obj\Release\net6.0\linux-x64\BlocksGameModule.AssemblyInfo.cs
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksGameModule~\Project\obj\Release\net6.0\linux-x64\BlocksGameModule.csproj.CoreCompileInputs.cache
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksGameModule~\Project\obj\Release\net6.0\linux-x64\BlocksGameModule.dll
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksGameModule~\Project\obj\Release\net6.0\linux-x64\refint\BlocksGameModule.dll
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksGameModule~\Project\obj\Release\net6.0\linux-x64\BlocksGameModule.pdb
+D:\unity_project\Color Connect 3D\Assets\CloudCode\BlocksGameModule~\Project\obj\Release\net6.0\linux-x64\ref\BlocksGameModule.dll

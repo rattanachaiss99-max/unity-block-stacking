@@ -1,0 +1,14 @@
+# ninja log v5
+14	11018	8003321953302847	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	edbf2c24e891fe12
+1	131	8010011649134746	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	18ffc85930c720dc
+8065	11030	8003322023423987	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	9669b11e6ee58e3a
+3856	11025	8003321994007932	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	5539c5bba053caf8
+6808	11028	8003322012480548	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	1d9f7b29294afce7
+11221	12953	8003322049937487	D:/unity_project/Color Connect 3D/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5c34603t/obj/armeabi-v7a/libgame.so	90a69aa73cf52431
+2432	11023	8003321979364132	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	17b14faeb48e1673
+9099	11221	8003322032750455	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	217a67131fed613b
+5305	11026	8003322005498281	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	6e3e4b681f0db80c
+1321	11021	8003321960217273	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	792e2d0685dacc68
+132	396	8010011651817370	D:/unity_project/Color Connect 3D/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5c34603t/obj/armeabi-v7a/libswappywrapper.so	500f9b008250edae
+3	149	8015120553723426	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	18ffc85930c720dc
+150	266	8015120554857091	D:/unity_project/Color Connect 3D/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5c34603t/obj/armeabi-v7a/libswappywrapper.so	500f9b008250edae

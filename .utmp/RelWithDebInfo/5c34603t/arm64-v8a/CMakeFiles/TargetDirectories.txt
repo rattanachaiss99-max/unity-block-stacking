@@ -1,0 +1,5 @@
+D:/unity_project/Color Connect 3D/.utmp/RelWithDebInfo/5c34603t/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/unity_project/Color Connect 3D/.utmp/RelWithDebInfo/5c34603t/arm64-v8a/CMakeFiles/rebuild_cache.dir
+D:/unity_project/Color Connect 3D/.utmp/RelWithDebInfo/5c34603t/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
+D:/unity_project/Color Connect 3D/.utmp/RelWithDebInfo/5c34603t/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
+D:/unity_project/Color Connect 3D/.utmp/RelWithDebInfo/5c34603t/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir

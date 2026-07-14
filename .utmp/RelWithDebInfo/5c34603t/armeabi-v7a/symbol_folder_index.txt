@@ -1,0 +1,1 @@
+D:\unity_project\Color Connect 3D\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\5c34603t\obj\armeabi-v7a

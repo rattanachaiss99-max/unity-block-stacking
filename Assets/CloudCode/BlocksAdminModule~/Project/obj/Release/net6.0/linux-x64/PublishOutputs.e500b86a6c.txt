@@ -1,0 +1,13 @@
+C:\Users\ratta\AppData\Local\Temp\BlocksAdminModule\module-compilation\BlocksAdminModule.dll
+C:\Users\ratta\AppData\Local\Temp\BlocksAdminModule\module-compilation\BlocksAdminModule.deps.json
+C:\Users\ratta\AppData\Local\Temp\BlocksAdminModule\module-compilation\BlocksAdminModule.pdb
+C:\Users\ratta\AppData\Local\Temp\BlocksAdminModule\module-compilation\Unity.Services.CloudCode.Apis.dll
+C:\Users\ratta\AppData\Local\Temp\BlocksAdminModule\module-compilation\Unity.Services.CloudCode.Core.dll
+C:\Users\ratta\AppData\Local\Temp\BlocksAdminModule\module-compilation\Google.Protobuf.dll
+C:\Users\ratta\AppData\Local\Temp\BlocksAdminModule\module-compilation\Grpc.Core.Api.dll
+C:\Users\ratta\AppData\Local\Temp\BlocksAdminModule\module-compilation\Grpc.Net.Client.dll
+C:\Users\ratta\AppData\Local\Temp\BlocksAdminModule\module-compilation\Grpc.Net.Common.dll
+C:\Users\ratta\AppData\Local\Temp\BlocksAdminModule\module-compilation\JsonSubTypes.dll
+C:\Users\ratta\AppData\Local\Temp\BlocksAdminModule\module-compilation\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ratta\AppData\Local\Temp\BlocksAdminModule\module-compilation\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ratta\AppData\Local\Temp\BlocksAdminModule\module-compilation\Newtonsoft.Json.dll

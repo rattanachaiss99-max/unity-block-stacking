@@ -1,0 +1,4 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Blocks/Leaderboards/TestScenes/ViewToggle/Assets/ViewToggle.uss?fileID=7433441132597879392&amp;guid=b0220eefe58474a3b903b9a96f49a665&amp;type=3#ViewToggle" />
+    <engine:Button text="Leader Board" class="blocks-button blocks-button--sm" style="height: 36px; width: 135px; bottom: 25px; justify-content: flex-start; align-self: auto; align-content: auto; align-items: auto; position: absolute; right: 25px; left: auto; top: auto;" />
+</engine:UXML>

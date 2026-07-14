@@ -1,0 +1,5 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://schemas.oracle.com/panel" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElementsSchema.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="background" style="flex-grow: 1; background-color: rgb(42, 42, 42); padding: 20px;">
+        <ui:ScrollView name="menu-container" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.2); border-radius: 10px; padding: 10px;" />
+    </ui:VisualElement>
+</ui:UXML>
